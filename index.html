@@ -11,7 +11,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
   
   <style>
-    /* CSS Nativo Optimizado y Ligero */
     :root {
       --color-bg: #f4fdf4;
       --color-text: #ffffff;
@@ -29,7 +28,6 @@
       min-height: 100vh;
     }
 
-    /* Contenedor Hero usando Flexbox nativo */
     .hero {
       position: relative;
       flex: 1;
@@ -43,7 +41,6 @@
       overflow: hidden;
     }
 
-    /* Imagen optimizada con carga perezosa y object-fit para emular background-size: cover */
     .hero-bg {
       position: absolute;
       top: 0;
@@ -52,7 +49,7 @@
       height: 100%;
       object-fit: cover;
       z-index: -1;
-      filter: brightness(0.5); /* Oscurecemos por CSS, es más eficiente que text-shadow */
+      filter: brightness(0.5);
     }
 
     .hero h1 {
@@ -123,15 +120,9 @@
     </button>
   </main>
 
-  <footer id="eco-footer"></footer>
+  <footer>
+    GreenTech Solutions &copy; 2026 - Cuidando el planeta y tu CPU
+  </footer>
 
-  <script>
-    // Vanilla JS: Reemplaza jQuery y Moment.js (Ahorro de ~350KB)
-    document.addEventListener('DOMContentLoaded', () => {
-      const anioActual = new Date().getFullYear();
-      document.getElementById('eco-footer').innerHTML = 
-        `GreenTech Solutions &copy; ${anioActual} - Cuidando el planeta y tu CPU`;
-    });
-  </script>
 </body>
 </html>
